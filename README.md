@@ -2,7 +2,7 @@
 
 question :
 
-why my profile image its a dick?
+why my profile pic its a dick?
 
 <!--
 **Saad2001BuilerMan/Saad2001BuilerMan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
