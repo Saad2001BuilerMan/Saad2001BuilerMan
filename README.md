@@ -1,8 +1,6 @@
 ## Hi
 
-question :
-
-why my profile pic its a dick?
+welcome to my page, here I do projects like S21Client json updater and such more :D
 
 <!--
 **Saad2001BuilerMan/Saad2001BuilerMan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
